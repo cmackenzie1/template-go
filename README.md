@@ -6,7 +6,7 @@ Minimal Go project template.
 - `internal/` – private packages
 - `Dockerfile` – multi-stage build (Debian trixie)
 - `justfile` – `fmt`, `lint`, `build`, `test`, `run`, `image`
-- `.github/` – CI and weekly Dependabot
+- `.github/` – CI
 
 ## Using this template
 
